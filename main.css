@@ -14,9 +14,25 @@
   left: 50%;
   top: 50%;
   transform: translate(-50%, -50%);
+  margin: 50px 0;
 }
 .gridBox {
-  width: 20px;
-  height: 20px;
   background-color: black;
+  transition: 0.2s;
+}
+.gridBox:hover {
+  background-color: blue;
+}
+button {
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 20px 0;
+  padding: 20px 50px;
+  background-color: red;
+  border-radius: 6px;
+  color: white;
+  font-size: 24px;
+  border: none;
+  cursor: pointer;
 }
